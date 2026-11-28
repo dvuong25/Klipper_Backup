@@ -83,6 +83,9 @@
         "hotend": "heater_fan hotend_fan",
         "part": "fan"
       },
+      "filament": {
+        "auto_open_editor": true
+      },
       "filament_sensors": {
         "master_enabled": true,
         "sensors": [
