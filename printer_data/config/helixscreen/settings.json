@@ -125,7 +125,7 @@
             "temperature_sensor SoC",
             "temperature_sensor EBB_NTC"
           ],
-          "timestamp": "2026-11-28T15:15:24Z"
+          "timestamp": "2026-11-28T15:19:46Z"
         },
         "optional": []
       },
@@ -157,7 +157,7 @@
         "last_color": "#FFFFFF",
         "last_white": 0.0,
         "led_on_at_start": false,
-        "light_button_pending": "output_pin caselight",
+        "light_button_pending": null,
         "macro_devices": [
           {
             "name": "Set Nozzle LEDs",
