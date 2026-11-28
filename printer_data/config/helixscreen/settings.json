@@ -157,7 +157,7 @@
         "last_color": "#FFFFFF",
         "last_white": 0.0,
         "led_on_at_start": false,
-        "light_button_pending": null,
+        "light_button_pending": "output_pin caselight",
         "macro_devices": [
           {
             "name": "Set Nozzle LEDs",
