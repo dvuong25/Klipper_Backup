@@ -39,8 +39,14 @@
     }
   },
   "log_path": "/tmp/helixscreen.log",
+  "motion": {
+    "jog_mode": 1
+  },
   "printers": {
     "default": {
+      "bed_occupancy": {
+        "last_occupied": "{\"filename\":\"Anthead Back Plate_ASA_3h13m.gcode\",\"job_id\":\"00005D\",\"object_height\":38.6,\"start_time\":1795531374.2122512}"
+      },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
         "load_filament": {
@@ -69,7 +75,34 @@
       },
       "hardware": {
         "expected": [],
-        "last_snapshot": {},
+        "last_snapshot": {
+          "fans": [
+            "fan_generic nevermore",
+            "controller_fan controller_fan_1",
+            "controller_fan controller_fan_2",
+            "heater_fan exhaust_fan",
+            "fan",
+            "heater_fan hotend_fan",
+            "fan_generic hotend_fan"
+          ],
+          "filament_sensors": [
+            "filament_switch_sensor my_sensor"
+          ],
+          "heaters": [
+            "heater_bed",
+            "extruder"
+          ],
+          "leds": [
+            "output_pin caselight",
+            "neopixel sb_leds"
+          ],
+          "sensors": [
+            "temperature_sensor MCU",
+            "temperature_sensor SoC",
+            "temperature_sensor EBB_NTC"
+          ],
+          "timestamp": "2026-11-28T15:14:53Z"
+        },
         "optional": []
       },
       "heaters": {
@@ -77,8 +110,64 @@
         "hotend": "extruder"
       },
       "leds": {
+        "auto_paired_bases": [
+          "LIGHTS",
+          "SET_NOZZLE_LEDS"
+        ],
+        "color_presets": [
+          "#FF4444",
+          "#FF6B35",
+          "#66BB6A",
+          "#00BCD4",
+          "#2962FF",
+          "#9C27B0",
+          "#FF4081"
+        ],
+        "last_brightness": 100,
+        "last_color": "#FFFFFF",
+        "last_white": 0.0,
+        "led_on_at_start": false,
+        "macro_devices": [
+          {
+            "name": "Set Nozzle LEDs",
+            "off_macro": "SET_NOZZLE_LEDS_OFF",
+            "on_macro": "SET_NOZZLE_LEDS_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          },
+          {
+            "name": "Lights",
+            "off_macro": "LIGHTS_OFF",
+            "on_macro": "LIGHTS_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          }
+        ],
         "selected": [],
+        "startup_brightness": 80,
         "strip": ""
+      },
+      "maintenance": {
+        "meters": {
+          "filter": {
+            "interval_h": 200,
+            "notified": false,
+            "used_h": 0.0
+          },
+          "nozzle": {
+            "interval_h": 500,
+            "notified": false,
+            "used_h": 0.0
+          },
+          "rails": {
+            "interval_h": 300,
+            "notified": false,
+            "used_h": 0.0
+          }
+        },
+        "total_h": 0.0
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -99,10 +188,12 @@
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
-      }
+      },
+      "type": "Voron 2.4"
     },
     "show_printer_switcher": false
   },
+  "telemetry_enabled": false,
   "theme": {
     "preset": 0
   }
