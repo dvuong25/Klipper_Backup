@@ -98,7 +98,14 @@
         ]
       },
       "hardware": {
-        "expected": [],
+        "expected": [
+          "heater_bed",
+          "extruder",
+          "fan",
+          "heater_fan hotend_fan",
+          "output_pin caselight",
+          "filament_switch_sensor my_sensor"
+        ],
         "last_snapshot": {
           "fans": [
             "fan_generic nevermore",
@@ -125,7 +132,7 @@
             "temperature_sensor SoC",
             "temperature_sensor EBB_NTC"
           ],
-          "timestamp": "2026-11-28T15:19:46Z"
+          "timestamp": "2026-11-28T15:20:04Z"
         },
         "optional": []
       },
@@ -157,7 +164,7 @@
         "last_color": "#FFFFFF",
         "last_white": 0.0,
         "led_on_at_start": false,
-        "light_button_pending": "output_pin caselight",
+        "light_button_pending": null,
         "macro_devices": [
           {
             "name": "Set Nozzle LEDs",
@@ -221,12 +228,14 @@
         "bed": "heater_bed",
         "hotend": "extruder"
       },
-      "type": "Voron 2.4"
+      "type": "Voron 2.4",
+      "wizard_completed": true
     },
     "show_printer_switcher": false
   },
-  "telemetry_enabled": false,
+  "telemetry_enabled": true,
   "theme": {
     "preset": 0
-  }
+  },
+  "wizard_completed": true
 }
