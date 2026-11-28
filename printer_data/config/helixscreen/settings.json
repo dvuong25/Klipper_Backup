@@ -75,8 +75,8 @@
       },
       "extra_sensors": {},
       "fans": {
-        "chamber": "",
-        "exhaust": "",
+        "chamber": "fan_generic nevermore",
+        "exhaust": "heater_fan exhaust_fan",
         "hotend": "heater_fan hotend_fan",
         "part": "fan"
       },
