@@ -55,7 +55,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Anthead Back Plate_ASA_3h13m.gcode\",\"job_id\":\"00005D\",\"object_height\":38.6,\"start_time\":1795531374.2122512}"
+        "last_occupied": "{\"filename\":\"PCBMount_ASA_1h39m.gcode\",\"job_id\":\"00005E\",\"object_height\":38.6,\"start_time\":1796576844.2190413}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -240,6 +240,9 @@
   "tour": {
     "completed": true,
     "last_seen_version": 2
+  },
+  "update": {
+    "dismissed_version": "1.1.2"
   },
   "wizard_completed": true
 }
