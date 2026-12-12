@@ -107,8 +107,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Test Piece (1)_PLA_8m30s.gcode\",\"job_id\":\"000061\",\"object_height\":6.4,\"start_time\":1797024800.4379642}",
-        "outlines": "{\"filename\":\"Test Piece (1)_PLA_8m30s.gcode\",\"objects\":[[[136.9,165.5],[213.1,165.5],[213.1,184.5],[136.9,184.5]]]}"
+        "last_occupied": "{\"filename\":\"Corner V2_Top_PLA_2h22m.gcode\",\"job_id\":\"000062\",\"object_height\":44.4,\"start_time\":1797033888.499984}",
+        "outlines": "{\"filename\":\"Corner V2_Top_PLA_2h22m.gcode\",\"objects\":[[[176.5,102.0],[179.5,99.0],[179.6,98.9],[179.7,98.8],[220.9,98.8],[220.9,251.2],[179.7,251.2],[179.6,251.1],[176.5,248.0],[176.5,102.0]],[[129.1,102.0],[132.1,99.0],[132.2,98.9],[132.2,98.8],[173.5,98.8],[173.5,251.2],[132.2,251.2],[132.2,251.1],[129.1,248.0],[129.1,102.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -245,20 +245,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 1.2047222222223164
+            "used_h": 2.7811111111114517
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 1.2047222222223164
+            "used_h": 2.7811111111114517
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 1.2047222222223164
+            "used_h": 2.7811111111114517
           }
         },
-        "total_h": 1.2047222222223164
+        "total_h": 2.7811111111114517
       },
       "moonraker_api_key": false,
       "moonraker_host": "10.0.0.119",
