@@ -118,8 +118,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Corner V2_Top_PLA_2h22m.gcode\",\"job_id\":\"000062\",\"object_height\":44.4,\"start_time\":1797033888.499984}",
-        "outlines": "{\"filename\":\"Corner V2_Top_PLA_2h22m.gcode\",\"objects\":[[[176.5,102.0],[179.5,99.0],[179.6,98.9],[179.7,98.8],[220.9,98.8],[220.9,251.2],[179.7,251.2],[179.6,251.1],[176.5,248.0],[176.5,102.0]],[[129.1,102.0],[132.1,99.0],[132.2,98.9],[132.2,98.8],[173.5,98.8],[173.5,251.2],[132.2,251.2],[132.2,251.1],[129.1,248.0],[129.1,102.0]]]}"
+        "last_occupied": "{\"filename\":\"Corner V2_Bottom_PLA_3h10m.gcode\",\"job_id\":\"000063\",\"object_height\":57.2,\"start_time\":1797085000.4264243}",
+        "outlines": "{\"filename\":\"Corner V2_Bottom_PLA_3h10m.gcode\",\"objects\":[[[180.0,102.0],[183.0,99.0],[183.1,98.9],[183.2,98.8],[224.4,98.8],[224.4,251.2],[183.2,251.2],[183.1,251.1],[180.0,248.0],[180.0,102.0]],[[125.6,102.0],[128.6,99.0],[128.7,98.9],[128.7,98.8],[170.0,98.8],[170.0,251.2],[128.7,251.2],[128.7,251.1],[125.6,248.0],[125.6,102.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -256,20 +256,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 5.381111111111858
+            "used_h": 5.954166666667503
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 5.381111111111858
+            "used_h": 5.954166666667503
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 5.381111111111858
+            "used_h": 5.954166666667503
           }
         },
-        "total_h": 5.381111111111858
+        "total_h": 5.954166666667503
       },
       "moonraker_api_key": false,
       "moonraker_host": "10.0.0.119",
