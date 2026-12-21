@@ -18,9 +18,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "drm/4c/0bm/800x480/32bpp",
-      "frame_ms": 14.200948,
+      "frame_ms": 14.197386,
       "passed": false,
-      "version": "1.1.3 (51228a1)"
+      "version": "1.1.4 (fc308b7)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": true,
