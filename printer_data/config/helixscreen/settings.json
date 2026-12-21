@@ -17,8 +17,8 @@
     },
     "gcode_render_mode": 0,
     "glass_probe": {
-      "board": "egl/4c/0bm/800x480/32bpp",
-      "frame_ms": 14.699951,
+      "board": "drm/4c/0bm/800x480/32bpp",
+      "frame_ms": 14.200948,
       "passed": false,
       "version": "1.1.3 (51228a1)"
     },
