@@ -12,5 +12,19 @@
     "signal_name": "SIGILL",
     "timestamp": "2026-12-21T03:04:28Z",
     "uptime_sec": 90
+  },
+  {
+    "abort_msg": "",
+    "app_version": "1.1.4",
+    "fault_addr": "0xffff45e4a9d8",
+    "fault_code_name": "ILL_ILLOPC",
+    "fingerprint": "SIGILL/1.1.4/0xffff45e4a9d8",
+    "github_issue": 0,
+    "github_url": "",
+    "sent_via": "telemetry",
+    "signal": 4,
+    "signal_name": "SIGILL",
+    "timestamp": "2027-01-01T02:54:58Z",
+    "uptime_sec": 171
   }
 ]
