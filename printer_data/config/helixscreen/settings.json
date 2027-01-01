@@ -123,14 +123,25 @@
         "timestamp": 1798772461,
         "total": 359,
         "window": 1
+      },
+      {
+        "heating": 143,
+        "phases": {
+          "HOMING": 34,
+          "QGL": 142
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798845108,
+        "total": 406,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_with_Tuning_PLA_24m45s.gcode\",\"job_id\":\"000064\",\"object_height\":30.1,\"start_time\":1798772079.562382}",
-        "outlines": "{\"filename\":\"Voron_Design_Cube_v7_with_Tuning_PLA_24m45s.gcode\",\"objects\":[[[160.0,160.0],[190.0,160.0],[190.0,190.0],[160.0,190.0],[160.0,160.0]]]}"
+        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_with_Tuning_PLA_24m48s.gcode\",\"job_id\":\"000065\",\"object_height\":30.1,\"start_time\":1798844702.475592}",
+        "outlines": "{\"filename\":\"Voron_Design_Cube_v7_with_Tuning_PLA_24m48s.gcode\",\"objects\":[[[160.0,160.0],[190.0,160.0],[190.0,190.0],[160.0,190.0],[160.0,160.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -267,20 +278,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 6.369166666667568
+            "used_h": 6.7850000000009665
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 6.369166666667568
+            "used_h": 6.7850000000009665
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 6.369166666667568
+            "used_h": 6.7850000000009665
           }
         },
-        "total_h": 6.369166666667568
+        "total_h": 6.7850000000009665
       },
       "moonraker_api_key": false,
       "moonraker_host": "10.0.0.119",
@@ -408,10 +419,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.3434637188911438
+        "heat_rate": 0.3307555615901947
       },
       "heater_bed": {
-        "heat_rate": 3.452063798904419
+        "heat_rate": 2.745380163192749
       }
     }
   },
