@@ -218,7 +218,7 @@
             "temperature_sensor SoC",
             "temperature_sensor EBB_NTC"
           ],
-          "timestamp": "2027-01-01T23:38:43Z"
+          "timestamp": "2027-01-02T01:21:40Z"
         },
         "optional": []
       },
@@ -312,8 +312,8 @@
       "panel_widgets": {
         "home": {
           "default": {
-            "hash": "e5efb69041afe60b",
-            "signature": "medium|12|8|||"
+            "hash": "15ad4cd8cb957f2b",
+            "signature": "medium|12|8|||ams_is_tool_changer=0,ams_slot_count=0,filament_sensor_count=1,led_controllable=1|table=1"
           },
           "grid": "12x8",
           "main_page_index": 0,
@@ -331,8 +331,32 @@
                   "rowspan": 4
                 },
                 {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "temperature",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 8,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "fan_stack",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 10,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "notifications",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
                   "col": 0,
-                  "colspan": 4,
+                  "colspan": 8,
                   "config": {
                     "layout_style": "detailed"
                   },
@@ -342,59 +366,43 @@
                   "rowspan": 4
                 },
                 {
-                  "col": 4,
+                  "col": 8,
                   "colspan": 4,
                   "enabled": true,
-                  "id": "tips",
-                  "row": 0,
-                  "rowspan": 4
-                },
-                {
-                  "col": 10,
-                  "colspan": 2,
-                  "enabled": true,
-                  "id": "led",
-                  "row": 6,
-                  "rowspan": 2
-                },
-                {
-                  "col": 8,
-                  "colspan": 2,
-                  "enabled": true,
-                  "id": "fan_stack",
-                  "row": 6,
-                  "rowspan": 2
+                  "id": "temp_graph",
+                  "row": 2,
+                  "rowspan": 6
                 },
                 {
                   "col": 6,
                   "colspan": 2,
                   "enabled": true,
-                  "id": "temperature",
-                  "row": 6,
+                  "id": "filament",
+                  "row": 2,
                   "rowspan": 2
                 },
                 {
                   "col": 4,
                   "colspan": 2,
                   "enabled": true,
-                  "id": "filament",
-                  "row": 6,
+                  "id": "led",
+                  "row": 2,
                   "rowspan": 2
                 },
                 {
-                  "col": 10,
-                  "colspan": 2,
-                  "enabled": true,
-                  "id": "notifications",
-                  "row": 4,
-                  "rowspan": 2
+                  "col": -1,
+                  "colspan": 8,
+                  "enabled": false,
+                  "id": "tips",
+                  "row": -1,
+                  "rowspan": 4
                 },
                 {
-                  "col": 8,
+                  "col": 6,
                   "colspan": 2,
                   "enabled": true,
                   "id": "bed_temperature",
-                  "row": 4,
+                  "row": 0,
                   "rowspan": 2
                 }
               ]
